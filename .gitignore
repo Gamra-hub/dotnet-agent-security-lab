@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+
+# Secrets / tokens -- never commit these
+*.token
+*.pat
+secrets.json
+appsettings.*.json
+.env
+
+# OS
+Thumbs.db
+.DS_Store
